@@ -20,18 +20,19 @@
 
 &nbsp;
 
-## 그라운드 룰
+## 📖 그라운드 룰
+
+* [Convention](https://github.com/leeari95/ACNH-wiki/wiki/Convention)
+* [Github](https://github.com/leeari95/ACNH-wiki/wiki/Github)
+
+## 🛠 기술 스택
 
 * 준비중...
 
-## 기술 스택
+## 🤓 궁금했던 점
 
 * 준비중...
 
-## 궁금했던 점
-
-* 준비중...
-
-## Trouble Shooting
+## 🔥 Trouble Shooting
 
 * 준비중...
