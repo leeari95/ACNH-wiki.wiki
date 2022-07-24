@@ -25,9 +25,9 @@
 * [Convention](https://github.com/leeari95/ACNH-wiki/wiki/Convention)
 * [Github](https://github.com/leeari95/ACNH-wiki/wiki/Github)
 
-## 🛠 기술 스택
+## 🛠 기술
 
-* 준비중...
+* [기술 스택](https://github.com/leeari95/ACNH-wiki/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 ## 🤓 궁금했던 점
 
