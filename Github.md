@@ -13,6 +13,6 @@
 ## 일정 관리
 
 * Github의 new projects 툴을 활용하여 일정 관리를 진행한다.
-  * story point는 피보나치 수열을 이용하여 estimate를 추정한다.
+  * story point는 피보나치 수열을 이용하여 estimate를 할당한다.
 
 <img width="1968" alt="image" src="https://user-images.githubusercontent.com/75905803/180648213-80f2f8a0-0fa7-48b4-9675-91e459f6218f.png">
