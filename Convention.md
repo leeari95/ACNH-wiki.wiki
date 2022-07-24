@@ -14,11 +14,3 @@
 * 🔧 [chore]   : 기타 사소한 변경사항 (빌드 스크립트 수정 등)
 * 💡 [comment] : 필요한 주석 추가 및 변경
 * 🔥 [remove]  : 파일, 폴더 삭제 작업
-
-#
-
-* git flow branch 전략을 참고하여 개발
-  * feature : 새로운 기능을 개발하는 브랜치 [feature/기능A]
-  * develop : 개발한 기능들을 합치는 브랜치 [develop]
-  * release : 이번 데모를 준비하는 브랜치 [release/0.1]
-  * main : 모든 준비가 완료된 데모를 올리는 브랜치
