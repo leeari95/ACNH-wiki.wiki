@@ -51,3 +51,4 @@ output.villagers
 
 * 참고링크
     * https://stackoverflow.com/questions/52463609/constrain-uicollectionview-height-to-match-height-of-contents
+    * https://stackoverflow.com/questions/42437966/how-to-adjust-height-of-uicollectionview-to-be-the-height-of-the-content-size-of
