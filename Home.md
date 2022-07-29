@@ -1,6 +1,6 @@
 # 너굴포털+
 
-<img src="https://i.imgur.com/XMixi1i.png" width="30%">
+<img src="https://camo.githubusercontent.com/d7281283d290c8806136fc3f4e1adf22fa43e8505c8fbbd31dd84d9b2f9137b5/68747470733a2f2f692e696d6775722e636f6d2f69537a535332312e706e67" width="30%">
 
 ### [📱 앱 설치하러 가기!!!](https://apps.apple.com/kr/app/%EB%84%88%EA%B5%B4%ED%8F%AC%ED%84%B8/id1636229399?platform=iphone)
 
