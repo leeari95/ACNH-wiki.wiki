@@ -1,5 +1,5 @@
 <h1><a href = "https://github.com/leeari95/ACNH-wiki/wiki">📖 Home</a></h1>
-<h1><a href = "https://apps.apple.com/kr/app/%EB%84%88%EA%B5%B4%ED%8F%AC%ED%84%B8/id1636229399?platform=iphone">📲 App Store</a></h1>
+<h1><a href = "https://apps.apple.com/kr/app/%EB%84%88%EA%B5%B4%ED%8F%AC%ED%84%B8/id1636229399?platform=iphone" target="_blank">📲 App Store</a></h1>
 <h1><a href = "https://github.com/leeari95/ACNH-wiki/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D"> 🛠 Skill</a></h1>
 <h1> 📚 Ground Rule </h1>
   <ul>
