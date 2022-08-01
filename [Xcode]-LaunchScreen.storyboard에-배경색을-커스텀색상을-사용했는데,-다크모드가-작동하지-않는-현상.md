@@ -1,4 +1,3 @@
-[Xcode] LaunchScreen.storyboard 다크모드가 작동하지 않는 현상
 
 > LaunchScreen.storyboard에 배경색을 커스텀 컬러로 지정해두고 시뮬레이터로 테스트해보았는데, 다크모드 컬러를 지정했음에도 불구하고 다크모드가 작동하지 않는 것이 문제였다.
 
