@@ -6,21 +6,8 @@
     <li><a href = "https://github.com/leeari95/ACNH-wiki/wiki/Github">GitHub</a></l1>
   </ul>
 <h1> 🔥 Trouble Shooting </h1>
-    <details>
-      <summary>
-        살펴보기
-      </summary>
-  <ul>
-    <li><a href = "https://github.com/leeari95/ACNH-wiki/wiki/%5B%EC%84%B1%EB%8A%A5%5D-%ED%95%84%ED%84%B0%EB%A7%81-%EA%B1%B8%EA%B3%A0-%EC%95%84%EC%9D%B4%ED%85%9C%EC%9D%84-%EC%B2%B4%ED%81%AC%ED%96%88%EC%9D%84-%EB%95%8C-%EC%95%B1%EC%9D%98-%EB%B0%98%EC%9D%91%EC%86%8D%EB%8F%84%EA%B0%80-%EB%8A%90%EB%A0%A4%EC%A7%80%EB%8A%94-%ED%98%84%EC%83%81">[성능] 필터링 걸고 아이템을 체크했을 때 앱의 반응속도가 느려지는 현상</a></l1>
-    <li><a href = "https://github.com/leeari95/ACNH-wiki/wiki/Github">GitHub</a></l1>
-    <li><a href = "https://github.com/leeari95/ACNH-wiki/wiki/Github">GitHub</a></l1>
-    <li><a href = "https://github.com/leeari95/ACNH-wiki/wiki/Github">GitHub</a></l1>
-    <li><a href = "https://github.com/leeari95/ACNH-wiki/wiki/Github">GitHub</a></l1>
-    <li><a href = "https://github.com/leeari95/ACNH-wiki/wiki/Github">GitHub</a></l1>
-  </ul>
-    </details>
 
-* []()
+* [[성능] 필터링 걸고 아이템을 체크했을 때 앱의 반응속도가 느려지는 현상](https://github.com/leeari95/ACNH-wiki/wiki/%5B%EC%84%B1%EB%8A%A5%5D-%ED%95%84%ED%84%B0%EB%A7%81-%EA%B1%B8%EA%B3%A0-%EC%95%84%EC%9D%B4%ED%85%9C%EC%9D%84-%EC%B2%B4%ED%81%AC%ED%96%88%EC%9D%84-%EB%95%8C-%EC%95%B1%EC%9D%98-%EB%B0%98%EC%9D%91%EC%86%8D%EB%8F%84%EA%B0%80-%EB%8A%90%EB%A0%A4%EC%A7%80%EB%8A%94-%ED%98%84%EC%83%81)
 * [[RxSwift] Cell에 ViewModel을 할당하여 바인딩 처리할 때 주의해야할 점](https://github.com/leeari95/ACNH-wiki/wiki/%5B%08RxSwift%5D-Cell%EC%97%90-ViewModel%EC%9D%84-%ED%95%A0%EB%8B%B9%ED%95%98%EC%97%AC-%EB%B0%94%EC%9D%B8%EB%94%A9-%EC%B2%98%EB%A6%AC%ED%95%A0-%EB%95%8C-%EC%A3%BC%EC%9D%98%ED%95%B4%EC%95%BC%ED%95%A0-%EC%A0%90)
 * [[ARC] dismiss 혹은 popViewController 호출 이후에도 메모리 할당이 해제되지 않는 이유?](https://github.com/leeari95/ACNH-wiki/wiki/%5BARC%5D-dismiss-%ED%98%B9%EC%9D%80-popViewController-%ED%98%B8%EC%B6%9C-%EC%9D%B4%ED%9B%84%EC%97%90%EB%8F%84-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%95%A0%EB%8B%B9%EC%9D%B4-%ED%95%B4%EC%A0%9C%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%9C%A0%3F)
 * [[UIKit] CollectionView의 높이를 콘텐츠 높이에 따라 동적으로 레이아웃 설정하는 법](https://github.com/leeari95/ACNH-wiki/wiki/%5BUIKit%5D-CollectionView%EC%9D%98-%EB%86%92%EC%9D%B4%EB%A5%BC-%EC%BD%98%ED%85%90%EC%B8%A0-%EB%86%92%EC%9D%B4%EC%97%90-%EB%94%B0%EB%9D%BC-%EB%8F%99%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EC%84%A4%EC%A0%95%ED%95%98%EB%8A%94-%EB%B2%95)
