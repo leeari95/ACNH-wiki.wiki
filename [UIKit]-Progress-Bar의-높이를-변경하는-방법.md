@@ -48,7 +48,7 @@ class ProgressBar: UIProgressView {
 ```
 * 먼저 UIProgressView를 상속받은 커스텀 뷰를 만들어 주었고,
 * intrinsicContentSize 프로퍼티를 오버라이드하여 편의 이니셜라이저로 초기화시 intrinsicContentSize의 높이를 할당할 수 있도록 구현해주었다.
-    * 이렇게 intrinsicContentSize를 직접 건들였던 이유는 오토 레이아웃을 따로 잡지 않아도 높이를 설정할 수 있게 하고 싶었다.
+    * 이렇게 intrinsicContentSize를 직접 건드렸던 이유는 오토 레이아웃을 따로 잡지 않아도 높이를 설정할 수 있게 하고 싶었다.
 * 그리고 높이에 따라 radius도 같이 설정하도록 위와 같은 코드를 구현해주었다.
     * UIProgressBar에는 한개의 뷰가 아니라 여러개의 뷰가 있어서 반복문을 통해 모두 변경해줄 수 있도록 구성하였다.
 * 이렇게 상속을 통해 커스텀 뷰를 구현하므로써 내가 원하던 뷰를 구현할 수 있게 되었다.
